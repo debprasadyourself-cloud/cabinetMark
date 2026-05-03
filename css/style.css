@@ -434,6 +434,126 @@ nav {
   margin-bottom: 15px;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap');
+
+.footer-section {
+  background: #F5F5F5;
+  padding: 70px 0 25px 0;
+  font-family: 'Jost', sans-serif;
+}
+
+.footer-col {
+  margin-bottom: 30px;
+}
+
+.footer-col h5 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1A1A1A;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.6;
+  font-weight: 300;
+  margin-bottom: 25px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #666666;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 300;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #1A1A1A;
+}
+
+.subscribe-form input {
+  width: 100%;
+  border: 1px solid #D9D9D9;
+  background: #FFFFFF;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 300;
+}
+
+.subscribe-form input::placeholder {
+  color: #A9A9A9;
+}
+
+.subscribe-form input:focus {
+  outline: none;
+  border-color: #999;
+}
+
+.subscribe-form button {
+  background: #A3B18A;
+  color: #FFFFFF;
+  border: none;
+  padding: 9px 28px;
+  border-radius: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.subscribe-form button:hover {
+  background: #92A077;
+}
+
+.social-icons a {
+  display: inline-block;
+  color: #1A1A1A;
+  font-size: 14px;
+  margin-right: 18px;
+}
+
+.social-icons a:hover {
+  color: #A3B18A;
+}
+
+.copyright-text {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #E8E8E8;
+}
+
+.copyright-text p {
+  font-size: 12px;
+  color: #888888;
+  margin: 0;
+  font-weight: 300;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .footer-section {
+    padding: 50px 0 20px 0;
+  }
+}
+
 /* MEDIA QUARIES */
 
 @media screen and (max-width: 1144px) {
